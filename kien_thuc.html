@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiến Thức Thủy Sinh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/bt.css">
+    <link rel="stylesheet" href="css/gio_hang.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-banner">
+        <div class="container header-content">
+            <div class="logo-area">
+                <img src="image/logo.jpg" class="logo-img">
+                <div>
+                    <div class="logo-text-small">THẾ GIỚI THỦY SINH</div>
+                    <div class="logo-text-main">AQUA SHOP</div>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="Aqua_shop.html" class="nav-link">Trang chủ</a>
+                <div class="dropdown">
+                    <a class="nav-link">Sản phẩm <i class="fas fa-caret-down ms-1"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ca_thuysinh.html" class="dropdown-item">
+                            Cá Thủy Sinh
+                        </a>
+                        <a href="ca_rong.html" class="dropdown-item">
+                            Cá Rồng - Cá Chép KOI
+                        </a>
+                        <a href="be_ca.html" class="dropdown-item">
+                            Bể Cá Các Loại
+                        </a>
+                        <a href="cay_thuysinh.html" class="dropdown-item">
+                            Cây Thủy Sinh
+                        </a>
+                        <a href="phukien.html" class="dropdown-item">
+                            Phụ kiện (Lọc, Sủi, Đèn)
+                        </a>
+                    </div>
+                </div>
+
+                <a href="kien_thuc.html" class="nav-link">Giới Thiệu/Kiến Thức</a>
+
+                <a href="giohang.html" class="nav-link cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+
+                <button class="btn-login" id="btnAuth">Để Lại Thông Tin</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-box">
+            <i class="fas fa-times close-modal" id="closeModal"></i>
+            <h2 class="modal-title">Thông Tin Khách Hàng</h2>
+
+            <form id="authForm">
+                <div class="form-group">
+                    <label>Họ và tên</label>
+                    <input type="text" class="form-control" required placeholder="Nhập họ và tên của bạn">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input type="tel" class="form-control" required placeholder="Nhập số điện thoại">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" class="form-control" required placeholder="example@gmail.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Địa chỉ nhận hàng</label>
+                    <input type="text" class="form-control" required
+                        placeholder="Số nhà, đường, phường/xã, quận/huyện...">
+                </div>
+
+                <button type="submit" class="btn-submit">Xác Nhận & Gửi</button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- NỘI DUNG -->
+
+    <main class="container">
+
+        <h1 class="section-title">
+
+            Giới Thiệu - Kiến Thức
+
+        </h1>
+        <div class="knowledge-box">
+
+            <h2>
+                Giới Thiệu Về Aqua Shop
+            </h2>
+
+            <p> Chào mừng bạn đến với chuyên mục kiến thức của Aqua Shop!</p>
+            <p> Tại đây, bạn sẽ được tìm hiểu những kiến thức cơ bản và hữu ích về cá cảnh và thủy sinh
+                như cách chăm sóc cá, thay nước đúng cách, lựa chọn thức ăn phù hợp, xử lý nước hồ cá, bố
+                trí bể thủy sinh và chăm sóc cây thủy sinh.</p><br>
+
+            <p> Ngoài ra, Aqua Shop còn chia sẻ các kinh nghiệm thực tế dành cho người mới bắt đầu như cách
+                nuôi cá khỏe mạnh, hạn chế cá bị bệnh, lựa chọn máy lọc phù hợp và tạo môi trường sống ổn định
+                cho cá cảnh. Những bài viết được trình bày ngắn gọn, dễ hiểu và đi kèm hình ảnh minh họa nhằm
+                giúp người dùng dễ dàng tham khảo và áp dụng.</p><br>
+
+            <p> Aqua Shop hy vọng sẽ trở thành nơi chia sẻ thông tin hữu ích dành cho cộng đồng yêu thích cá
+                cảnh và thủy sinh, giúp mọi người dễ dàng xây dựng những bể cá đẹp mắt, sinh động và đầy sức sống.
+
+            </p>
+
+        </div>
+        <div class="knowledge-box">
+
+            <h2>
+                Kiến Thức Cần Có Khi Tham Gia Bộ Môn Này
+            </h2>
+
+            <p> Nuôi cá cảnh và chơi thủy sinh không chỉ là một sở thích giúp thư giãn mà còn là nghệ thuật
+                tạo nên một không gian sống sinh động và gần gũi với thiên nhiên. Để sở hữu một bể cá đẹp và
+                duy trì môi trường sống khỏe mạnh cho cá, người nuôi cần trang bị những kiến thức cơ bản về
+                cách chăm sóc cá, xử lý nước và lựa chọn thiết bị phù hợp.</p><br>
+
+            <p> Một trong những yếu tố quan trọng nhất khi nuôi cá cảnh là chất lượng nước. Nước trong bể cần
+                được giữ sạch, ổn định nhiệt độ và có hệ thống lọc phù hợp để loại bỏ cặn bẩn cũng như các chất
+                gây hại cho cá. Người nuôi nên thay nước định kỳ từ 20% đến 30% mỗi tuần để giúp môi trường trong
+                bể luôn ổn định. Ngoài ra, việc sử dụng máy lọc, sủi oxy và đèn chiếu sáng phù hợp cũng góp phần
+                giúp cá phát triển khỏe mạnh và tăng tính thẩm mỹ cho bể thủy sinh.</p><br>
+
+            <p> Bên cạnh môi trường sống, việc lựa chọn thức ăn phù hợp cũng rất quan trọng. Mỗi loại cá sẽ có chế
+                độ dinh dưỡng khác nhau, vì vậy người nuôi cần tìm hiểu kỹ về đặc điểm của từng loài để lựa chọn thức
+                ăn hợp lý. Không nên cho cá ăn quá nhiều vì thức ăn thừa sẽ làm ô nhiễm nguồn nước và dễ phát sinh bệnh.
+                Thay vào đó, nên cho cá ăn với lượng vừa đủ từ một đến hai lần mỗi ngày.</p><br>
+
+            <p> Đối với người yêu thích thủy sinh, cây thủy sinh không chỉ giúp bể cá đẹp hơn mà còn đóng vai trò cân
+                bằng hệ sinh thái trong hồ. Một số loại cây thủy sinh phổ biến và dễ chăm sóc dành cho người mới bắt đầu
+                có thể kể đến như rong đuôi chó, ráy, dương xỉ Java hay cỏ thìa. Khi kết hợp cây thủy sinh với đá, lũa
+                và hệ thống ánh sáng phù hợp, người chơi có thể tạo nên những bể cá mang phong cách tự nhiên và sinh
+                động.</p><br>
+
+            <p> Ngoài ra, người nuôi cá cũng cần chú ý theo dõi sức khỏe của cá để phát hiện sớm các dấu hiệu
+                bất thường như bỏ ăn, bơi lờ đờ hoặc xuất hiện đốm trắng trên cơ thể. Việc duy trì môi trường nước sạch
+                và ổn định sẽ giúp hạn chế đáng kể các bệnh thường gặp ở cá cảnh.</p><br>
+
+            <p> Aqua Shop mong muốn mang đến cho cộng đồng yêu thích cá cảnh và thủy sinh những kiến thức hữu ích, kinh
+                nghiệm thực tế và nguồn cảm hứng trong việc xây dựng các bể cá đẹp mắt, sinh động và đầy sức sống.
+                Dù bạn là người mới bắt đầu hay đã có kinh nghiệm, việc tìm hiểu và chăm sóc đúng cách sẽ giúp thú chơi
+                cá cảnh trở nên thú vị và thư giãn hơn mỗi ngày.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="contact-info">
+                    <h5 class="footer-heading">VỀ AQUA SHOP</h5>
+                    <p style="color: white; font-weight: bold;">Hệ thống cung cấp cá cảnh và thiết bị thủy sinh uy tín
+                        hàng đầu.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Số 123 Đường Hoàng Quốc Việt, Quận Bắc Từ Liêm, Hà Nội</p>
+                    <p><i class="fas fa-phone-alt"></i> Hotline: 0988.xxx.xxx</p>
+                    <p><i class="fas fa-envelope"></i> Email: cskh@aquashop.vn</p>
+                </div>
+
+                <div>
+                    <h5 class="footer-heading">Chính Sách</h5>
+                    <ul class="footer-list">
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Chính sách bảo hành</a>
+                        </li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Chính sách đổi trả cá</a>
+                        </li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Vận chuyển & Giao
+                                hàng</a></li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Bảo mật thông tin</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="footer-heading">Hỗ Trợ Khách Hàng</h5>
+                    <ul class="footer-list">
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Hướng dẫn mua hàng</a>
+                        </li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Hướng dẫn thanh toán</a>
+                        </li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Kinh nghiệm nuôi cá</a>
+                        </li>
+                        <li><a href="#" class="footer-link"><i class="fas fa-angle-right"></i> Nhận tư vấn Setup bể</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="footer-heading">Kết Nối Với Chúng Tôi</h5>
+                    <div style="font-size: 1.5rem;">
+                        <a href="#" class="footer-link" style="margin-right: 15px;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="footer-link" style="margin-right: 15px;"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="footer-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <script src="js/bt.js"></script>
+    <script src="js/loc_sp.js"></script>
+</body>
+
+</html>
